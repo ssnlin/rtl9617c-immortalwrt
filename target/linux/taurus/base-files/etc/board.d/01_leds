@@ -20,6 +20,7 @@ youhua,pt1500-h01-2p5g)
 	;;
 youhua,pt1570-h10-cu-2p5g|\
 youhua,pt1570-h10-ct-2p5g|\
+raisecom,msg2600c-xus-4e4v|\
 tianyi,tyfza1-2p5g|\
 tianyi,tyfza1-4ge)
     ucidef_set_led_netdev "wan" "WAN" "LED_PPP_G" "pppoe-wan" "link"

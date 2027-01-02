@@ -134,4 +134,13 @@ define Device/youhua_pt1570_r10_4ge
 endef
 TARGET_DEVICES += youhua_pt1570_r10_4ge
 
+define Device/raisecom_msg2600c_xus_4e4v
+  DEVICE_VENDOR := Raisecom
+  DEVICE_MODEL := MSG2600C-XUS-4E4V
+  SUPPORTED_DEVICES := raisecom,msg2600c-xus-4e4v
+  DEVICE_DTS := rtl9617c-raisecom-msg2600c-xus-4e4v
+  DEVICE_PACKAGES := $(RTL9617C_COMMON_PACKAGES) $(RTL9617C_FXS_PACKAGES)
+endef
+TARGET_DEVICES += raisecom_msg2600c_xus_4e4v
+
 $(eval $(call BuildImage))

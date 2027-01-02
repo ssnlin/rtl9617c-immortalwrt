@@ -16,6 +16,7 @@ Native Linux 6.18 OpenWrt / ImmortalWrt target support for the Realtek Taurus (R
 | `tianyi_tyfza1_4ge` | Tianyi TYFZA1 4GE | 4× GE, 10G PON | RTL8852CE + RTL8192XBE (WFO) | PEF31001 FXS + Pango 2.5G FTTR FPGA |
 | `tianyi_tyfza1_4ge_asic` | Tianyi TYFZA1 4GE ASIC | 4× GE, 10G PON | RTL8852CE + RTL8192XBE (WFO) | PEF31001 FXS + UMM1001M FTTR ASIC |
 | `tianyi_tyfca1_2p5g` | Tianyi TYFCA1 2.5G (RTL9607DM) | 1× 2.5G + 1× GE, GPON/EPON | RTL8852CE + RTL8192XBE (WFO) | — |
+| `raisecom_msg2600c_xus_4e4v` | Raisecom MSG2600C-XUS-4E4V | 1× 2.5G + 3× GE, PON | — | PEF31001 FXS |
 
 ## Architecture Overview
 

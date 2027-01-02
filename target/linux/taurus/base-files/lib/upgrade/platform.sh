@@ -13,6 +13,7 @@ platform_check_image() {
 	youhua,pt1570-h10-cu-2p5g|\
 	youhua,pt1570-h10-ct-2p5g|\
 	youhua,pt1570-r10-4ge|\
+	raisecom,msg2600c-xus-4e4v|\
 	tianyi,tyfza1-2p5g|\
 	tianyi,tyfza1-4ge|\
 	tianyi,tyfza1-2p5g-asic|\
@@ -36,6 +37,7 @@ platform_do_upgrade() {
 	youhua,pt1570-h10-cu-2p5g|\
 	youhua,pt1570-h10-ct-2p5g|\
 	youhua,pt1570-r10-4ge|\
+	raisecom,msg2600c-xus-4e4v|\
 	tianyi,tyfza1-2p5g|\
 	tianyi,tyfza1-4ge|\
 	tianyi,tyfza1-2p5g-asic|\
